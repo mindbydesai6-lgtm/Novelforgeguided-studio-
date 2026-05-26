@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+/* Custom animations and scrollbars to give the applet an elite, ultra-fluid IDE feel */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleUp {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes floatGlow {
+  0%, 100% { transform: translateY(0px) scale(1); filter: brightness(1); }
+  50% { transform: translateY(-6px) scale(1.02); filter: brightness(1.2); }
+}
+
+@keyframes subtlePulse {
+  0%, 100% { opacity: 0.8; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.03); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes borderGlowRotation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in-right {
+  animation: fadeInRight 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scale-up {
+  animation: scaleUp 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.animate-spin-slow {
+  animation: spinSlow 12s linear infinite;
+}
+
+.animate-float {
+  animation: floatGlow 5s ease-in-out infinite;
+}
+
+.animate-subtle-pulse {
+  animation: subtlePulse 3s ease-in-out infinite;
+}
+
+/* Premium developer grid backdrop */
+.lovey-grid {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+}
+
+/* High-vibrancy color-cycling animated border */
+.rainbow-glowing-border {
+  background: linear-gradient(90deg, #c084fc, #f472b6, #38bdf8, #818cf8, #c084fc);
+  background-size: 300% 300%;
+  animation: borderGlowRotation 4s ease infinite;
+}
+
+/* Customized scrollbar design for dark editor workspaces */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030611;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+  border: 2px solid #030611;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6366f1;
+}
+
+/* Custom form states */
+select option {
+  background-color: #0d1225;
+  color: #f1f5f9;
+}
+
+textarea {
+  tab-size: 4;
+}
+
+/* Sleek pulse indicator */
+.pulse-glow-pink {
+  box-shadow: 0 0 12px rgba(244, 114, 182, 0.4);
+}
+
+.pulse-glow-indigo {
+  box-shadow: 0 0 12px rgba(99, 102, 241, 0.4);
+}
+
+.pulse-glow-cyan {
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.4);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "NovelForge AI",
+  "description": "An AI-powered novel drafting and structural planning studio featuring dynamic narrative arc visualization, story memory lore-books, and context-aware story generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
